@@ -1,7 +1,7 @@
 .DS_Store
 .idea
 yarn-error.log
-build/bundle.js
+# build/bundle.js
 assets/app/*
 server/config.json
 server/config.*.json
@@ -9,7 +9,7 @@ server/data.json
 server/data.*.json
 node_modules
 npm-debug.log
-dist
+# dist
 
 # coverage output
 coverage.lcov
